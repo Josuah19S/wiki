@@ -9,5 +9,10 @@
     {{ content|safe }}
   </div>
   <hr>
+  
   <a href="{% url 'index' %}">Back to home</a>
+
+  <hr>
+
+  <a href="{% url 'edit_page' title %}">Edit page</a>
 {% endblock %}
