@@ -1,0 +1,10 @@
+{% extends "encyclopedia/layout.html" %}
+
+{% block title %}
+  Page not found
+{% endblock%}
+
+{% block body %}
+  <p>Error 404: not found</p>
+  <a href="{% url 'index' %}">Back to home</a>
+{% endblock %}

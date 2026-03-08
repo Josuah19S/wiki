@@ -1,0 +1,13 @@
+{% extends "encyclopedia/layout.html" %}
+
+{% block title %}
+  {{ title }}
+{% endblock %}
+
+{% block body %}
+  <div class="entry-content">
+    {{ content|safe }}
+  </div>
+  <hr>
+  <a href="{% url 'index' %}">Back to home</a>
+{% endblock %}
